@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME:กันตินันท์ ทั่งทอง
+# STUDENT ID:690610660
